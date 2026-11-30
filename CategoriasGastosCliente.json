@@ -24363,7 +24363,7 @@
           "Id": 8,
           "Nombre": "Servicios",
           "Orden": 111,
-          "Total": 204.57,
+          "Total": 140.76,
           "Tipos": [
             {
               "Id": 32,
@@ -24396,24 +24396,18 @@
               "Id": 1039,
               "Nombre": "Butano",
               "Orden": 1039,
-              "Total": 83.36,
+              "Total": 19.55,
               "Productos": [
                 {
                   "Id": 2074,
                   "Nombre": "Butano",
-                  "Total": 83.36,
+                  "Total": 19.55,
                   "Tickets": [
                     {
-                      "Id": 37280,
-                      "Fecha": "2026-12-01T00:00:00",
-                      "Descripcion": "Butano presupuestado",
-                      "Importe": 35.90
-                    },
-                    {
-                      "Id": 37290,
-                      "Fecha": "2026-12-01T00:00:00",
+                      "Id": 37322,
+                      "Fecha": "2026-11-24T20:11:00",
                       "Descripcion": "Butano",
-                      "Importe": 47.46
+                      "Importe": 19.55
                     }
                   ]
                 }
@@ -24712,7 +24706,7 @@
       ]
     },
     {
-      "IdPeriodo": 2701,
+      "IdPeriodo": 2612,
       "Nombre": "noviembre - diciembre",
       "Desde": "2026-11-20T00:00:00",
       "Hasta": "2026-12-19T23:59:00",
@@ -24722,7 +24716,7 @@
           "Id": 1,
           "Nombre": "Alimentación",
           "Orden": 10,
-          "Total": 168.92,
+          "Total": 262.26,
           "Tipos": [
             {
               "Id": 10,
@@ -24842,16 +24836,22 @@
               "Id": 13,
               "Nombre": "Conservas",
               "Orden": 13,
-              "Total": 1.45,
+              "Total": 2.90,
               "Productos": [
                 {
                   "Id": 5078,
                   "Nombre": "Pimiento del piquillo",
-                  "Total": 1.45,
+                  "Total": 2.90,
                   "Tickets": [
                     {
                       "Id": 37377,
                       "Fecha": "2026-11-21T19:33:00",
+                      "Descripcion": "PIMIENTO PIQUILLO",
+                      "Importe": 1.45
+                    },
+                    {
+                      "Id": 40195,
+                      "Fecha": "2026-11-28T18:52:00",
                       "Descripcion": "PIMIENTO PIQUILLO",
                       "Importe": 1.45
                     }
@@ -24863,16 +24863,28 @@
               "Id": 16,
               "Nombre": "Huevos",
               "Orden": 16,
-              "Total": 5.25,
+              "Total": 13.35,
               "Productos": [
                 {
                   "Id": 28,
                   "Nombre": "Huevos medianos",
-                  "Total": 5.25,
+                  "Total": 13.35,
                   "Tickets": [
                     {
                       "Id": 37386,
                       "Fecha": "2026-11-21T19:33:00",
+                      "Descripcion": "24 HUEVOS FRESCOS",
+                      "Importe": 5.25
+                    },
+                    {
+                      "Id": 40187,
+                      "Fecha": "2026-11-26T20:14:00",
+                      "Descripcion": "HUEVOS M",
+                      "Importe": 2.85
+                    },
+                    {
+                      "Id": 40194,
+                      "Fecha": "2026-11-28T18:52:00",
                       "Descripcion": "24 HUEVOS FRESCOS",
                       "Importe": 5.25
                     }
@@ -24884,7 +24896,7 @@
               "Id": 17,
               "Nombre": "Lácteos",
               "Orden": 17,
-              "Total": 20.11,
+              "Total": 30.90,
               "Productos": [
                 {
                   "Id": 33,
@@ -24902,20 +24914,44 @@
                 {
                   "Id": 42,
                   "Nombre": "Queso cocinar",
-                  "Total": 2.95,
+                  "Total": 11.30,
                   "Tickets": [
                     {
                       "Id": 37384,
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "QUESO FRESCO CABRA",
                       "Importe": 2.95
+                    },
+                    {
+                      "Id": 40170,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "QUESO COTTAGE",
+                      "Importe": 1.50
+                    },
+                    {
+                      "Id": 40177,
+                      "Fecha": "2026-11-26T14:34:00",
+                      "Descripcion": "QUESO FETA",
+                      "Importe": 2.40
+                    },
+                    {
+                      "Id": 40198,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "QUESO FRESCO CABRA",
+                      "Importe": 2.95
+                    },
+                    {
+                      "Id": 40200,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "QUESO COTTAGE",
+                      "Importe": 1.50
                     }
                   ]
                 },
                 {
                   "Id": 78,
                   "Nombre": "Queso en lonchas",
-                  "Total": 4.74,
+                  "Total": 7.18,
                   "Tickets": [
                     {
                       "Id": 37374,
@@ -24928,6 +24964,12 @@
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "QUESO LONCHAS TIERNO",
                       "Importe": 2.30
+                    },
+                    {
+                      "Id": 40197,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "QUESO LONCHAS TIERNO",
+                      "Importe": 2.44
                     }
                   ]
                 },
@@ -24969,18 +25011,43 @@
               "Id": 28,
               "Nombre": "Aperitivos",
               "Orden": 28,
-              "Total": 11.00,
+              "Total": 28.05,
               "Productos": [
                 {
                   "Id": 72,
                   "Nombre": "Empanada",
-                  "Total": 11.00,
+                  "Total": 25.45,
                   "Tickets": [
                     {
                       "Id": 37397,
                       "Fecha": "2026-11-21T10:00:00",
                       "Descripcion": "Empanada de bacalao con pasas 1,5 Kg",
                       "Importe": 11.00
+                    },
+                    {
+                      "Id": 40215,
+                      "Fecha": "2026-11-28T11:30:00",
+                      "Descripcion": "1/2 Empanada de carne",
+                      "Importe": 7.10
+                    },
+                    {
+                      "Id": 40216,
+                      "Fecha": "2026-11-28T11:30:00",
+                      "Descripcion": "1/2 Empanada de atún",
+                      "Importe": 7.35
+                    }
+                  ]
+                },
+                {
+                  "Id": 37,
+                  "Nombre": "Patatillas",
+                  "Total": 2.60,
+                  "Tickets": [
+                    {
+                      "Id": 40218,
+                      "Fecha": "2026-11-29T13:30:00",
+                      "Descripcion": "Patatillas",
+                      "Importe": 2.60
                     }
                   ]
                 }
@@ -24990,8 +25057,21 @@
               "Id": 6,
               "Nombre": "Fruta y verdura",
               "Orden": 30,
-              "Total": 24.15,
+              "Total": 40.00,
               "Productos": [
+                {
+                  "Id": 74,
+                  "Nombre": "Aguacate",
+                  "Total": 1.79,
+                  "Tickets": [
+                    {
+                      "Id": 40185,
+                      "Fecha": "2026-11-27T20:17:00",
+                      "Descripcion": "AGUACATE HASS 1ª",
+                      "Importe": 1.79
+                    }
+                  ]
+                },
                 {
                   "Id": 5115,
                   "Nombre": "Arándanos",
@@ -25021,13 +25101,19 @@
                 {
                   "Id": 5143,
                   "Nombre": "Boniato",
-                  "Total": 0.90,
+                  "Total": 1.77,
                   "Tickets": [
                     {
                       "Id": 37393,
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "BATATA GRANEL",
                       "Importe": 0.90
+                    },
+                    {
+                      "Id": 40204,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "BATATA GRANEL",
+                      "Importe": 0.87
                     }
                   ]
                 },
@@ -25058,26 +25144,57 @@
                   ]
                 },
                 {
+                  "Id": 57,
+                  "Nombre": "Champiñones",
+                  "Total": 1.53,
+                  "Tickets": [
+                    {
+                      "Id": 40208,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "CHAMPIÑON LIMPIO LAM",
+                      "Importe": 1.53
+                    }
+                  ]
+                },
+                {
                   "Id": 23,
                   "Nombre": "Ensalada",
-                  "Total": 0.90,
+                  "Total": 2.10,
                   "Tickets": [
                     {
                       "Id": 37381,
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "CANÓNIGOS",
                       "Importe": 0.90
+                    },
+                    {
+                      "Id": 40202,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "CANÓNIGOS",
+                      "Importe": 1.20
                     }
                   ]
                 },
                 {
                   "Id": 5081,
                   "Nombre": "Espinacas",
-                  "Total": 1.15,
+                  "Total": 3.45,
                   "Tickets": [
                     {
                       "Id": 37380,
                       "Fecha": "2026-11-21T19:33:00",
+                      "Descripcion": "ESPINACA BABY",
+                      "Importe": 1.15
+                    },
+                    {
+                      "Id": 40171,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "ESPINACA BABY",
+                      "Importe": 1.15
+                    },
+                    {
+                      "Id": 40201,
+                      "Fecha": "2026-11-28T18:52:00",
                       "Descripcion": "ESPINACA BABY",
                       "Importe": 1.15
                     }
@@ -25099,13 +25216,32 @@
                 {
                   "Id": 34,
                   "Nombre": "Manzana",
-                  "Total": 3.59,
+                  "Total": 4.24,
                   "Tickets": [
                     {
                       "Id": 37353,
                       "Fecha": "2026-11-21T14:12:03",
                       "Descripcion": "MANZAN.PINK-LADY",
                       "Importe": 3.59
+                    },
+                    {
+                      "Id": 40189,
+                      "Fecha": "2026-11-26T20:14:00",
+                      "Descripcion": "MANZANA GOLDEN",
+                      "Importe": 0.65
+                    }
+                  ]
+                },
+                {
+                  "Id": 28162,
+                  "Nombre": "Naranja",
+                  "Total": 0.60,
+                  "Tickets": [
+                    {
+                      "Id": 40173,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "NARANJA",
+                      "Importe": 0.60
                     }
                   ]
                 },
@@ -25151,7 +25287,7 @@
                 {
                   "Id": 48,
                   "Nombre": "Tomate fresco",
-                  "Total": 4.37,
+                  "Total": 11.28,
                   "Tickets": [
                     {
                       "Id": 37376,
@@ -25170,6 +25306,30 @@
                       "Fecha": "2026-11-23T19:26:00",
                       "Descripcion": "TOMATE RAMA 1ª",
                       "Importe": 1.03
+                    },
+                    {
+                      "Id": 40176,
+                      "Fecha": "2026-11-26T14:34:00",
+                      "Descripcion": "T.CHERRY 500 GR",
+                      "Importe": 2.20
+                    },
+                    {
+                      "Id": 40188,
+                      "Fecha": "2026-11-26T20:14:00",
+                      "Descripcion": "TOMATE ENSALADA",
+                      "Importe": 1.73
+                    },
+                    {
+                      "Id": 40184,
+                      "Fecha": "2026-11-27T20:17:00",
+                      "Descripcion": "TOMATE PERA",
+                      "Importe": 0.78
+                    },
+                    {
+                      "Id": 40199,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "T.CHERRY 500 GR",
+                      "Importe": 2.20
                     }
                   ]
                 }
@@ -25179,8 +25339,21 @@
               "Id": 30,
               "Nombre": "Frutos secos",
               "Orden": 30,
-              "Total": 4.34,
+              "Total": 7.14,
               "Productos": [
+                {
+                  "Id": 5118,
+                  "Nombre": "Cocktail",
+                  "Total": 2.80,
+                  "Tickets": [
+                    {
+                      "Id": 40210,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "COCKTAIL TOSTADO SAL",
+                      "Importe": 2.80
+                    }
+                  ]
+                },
                 {
                   "Id": 5109,
                   "Nombre": "Coco rallado",
@@ -25213,12 +25386,12 @@
               "Id": 31,
               "Nombre": "Pasteles & Bollería",
               "Orden": 31,
-              "Total": 14.05,
+              "Total": 20.55,
               "Productos": [
                 {
                   "Id": 60,
                   "Nombre": "Bollería",
-                  "Total": 3.00,
+                  "Total": 4.50,
                   "Tickets": [
                     {
                       "Id": 39165,
@@ -25231,13 +25404,19 @@
                       "Fecha": "2026-11-21T11:05:00",
                       "Descripcion": "Croisant normal",
                       "Importe": 1.50
+                    },
+                    {
+                      "Id": 39176,
+                      "Fecha": "2026-11-25T17:54:00",
+                      "Descripcion": "Croisant normal",
+                      "Importe": 1.50
                     }
                   ]
                 },
                 {
                   "Id": 59,
                   "Nombre": "Pan",
-                  "Total": 5.90,
+                  "Total": 10.90,
                   "Tickets": [
                     {
                       "Id": 39167,
@@ -25250,6 +25429,18 @@
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "PAN DE PUEBLO",
                       "Importe": 1.60
+                    },
+                    {
+                      "Id": 40175,
+                      "Fecha": "2026-11-26T14:34:00",
+                      "Descripcion": "BARRA RÚSTICA",
+                      "Importe": 0.70
+                    },
+                    {
+                      "Id": 40191,
+                      "Fecha": "2026-11-27T19:59:00",
+                      "Descripcion": "Pan chia de molde grande",
+                      "Importe": 4.30
                     }
                   ]
                 },
@@ -25285,7 +25476,7 @@
               "Id": 39,
               "Nombre": "Pescado congelado",
               "Orden": 39,
-              "Total": 5.30,
+              "Total": 10.42,
               "Productos": [
                 {
                   "Id": 1075,
@@ -25299,6 +25490,67 @@
                       "Importe": 5.30
                     }
                   ]
+                },
+                {
+                  "Id": 5085,
+                  "Nombre": "Salmón",
+                  "Total": 5.12,
+                  "Tickets": [
+                    {
+                      "Id": 40169,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "FTE SALMON SALVAJE",
+                      "Importe": 5.12
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Id": 4,
+              "Nombre": "Carne",
+              "Orden": 40,
+              "Total": 6.96,
+              "Productos": [
+                {
+                  "Id": 40,
+                  "Nombre": "Pollo",
+                  "Total": 6.96,
+                  "Tickets": [
+                    {
+                      "Id": 40168,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "PECHUGA 2 UND",
+                      "Importe": 3.02
+                    },
+                    {
+                      "Id": 40209,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "PECHUGA 2 UND",
+                      "Importe": 3.94
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Id": 40,
+              "Nombre": "Pescadería Marisco",
+              "Orden": 40,
+              "Total": 2.09,
+              "Productos": [
+                {
+                  "Id": 5093,
+                  "Nombre": "Langostino",
+                  "Total": 2.09,
+                  "Tickets": [
+                    {
+                      "Id": 40190,
+                      "Fecha": "2026-11-26T20:14:00",
+                      "Descripcion": "LANGOSTINO COCID",
+                      "Importe": 2.09
+                    }
+                  ]
                 }
               ]
             },
@@ -25306,18 +25558,49 @@
               "Id": 7,
               "Nombre": "Charcutería",
               "Orden": 50,
-              "Total": 0.95,
+              "Total": 9.20,
               "Productos": [
+                {
+                  "Id": 29,
+                  "Nombre": "Jamón cocido",
+                  "Total": 7.25,
+                  "Tickets": [
+                    {
+                      "Id": 40183,
+                      "Fecha": "2026-11-27T20:17:00",
+                      "Descripcion": "JAMÓN COCIDO",
+                      "Importe": 2.75
+                    },
+                    {
+                      "Id": 40211,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "JAMÓN COCIDO 92%",
+                      "Importe": 2.25
+                    },
+                    {
+                      "Id": 40212,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "JAMÓN COCIDO 92%",
+                      "Importe": 2.25
+                    }
+                  ]
+                },
                 {
                   "Id": 30,
                   "Nombre": "Jamón serrano",
-                  "Total": 0.95,
+                  "Total": 1.95,
                   "Tickets": [
                     {
                       "Id": 39175,
                       "Fecha": "2026-11-23T19:26:00",
                       "Descripcion": "JAM.NAVIDUL LON.45",
                       "Importe": 0.95
+                    },
+                    {
+                      "Id": 40165,
+                      "Fecha": "2026-11-25T20:23:00",
+                      "Descripcion": "Jamón curado Navidul",
+                      "Importe": 1.00
                     }
                   ]
                 }
@@ -25327,8 +25610,27 @@
               "Id": 1,
               "Nombre": "Bebidas",
               "Orden": 80,
-              "Total": 2.90,
+              "Total": 6.14,
               "Productos": [
+                {
+                  "Id": 3,
+                  "Nombre": "Agua",
+                  "Total": 3.24,
+                  "Tickets": [
+                    {
+                      "Id": 40164,
+                      "Fecha": "2026-11-25T20:23:00",
+                      "Descripcion": "Agua Fontiña 1,5 l x 6",
+                      "Importe": 1.62
+                    },
+                    {
+                      "Id": 40207,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "AGUADOY P-6X1,5L",
+                      "Importe": 1.62
+                    }
+                  ]
+                },
                 {
                   "Id": 5,
                   "Nombre": "Bebida vegetal",
@@ -25381,18 +25683,24 @@
               "Id": 3039,
               "Nombre": "Pescado ahumado",
               "Orden": 3039,
-              "Total": 3.59,
+              "Total": 7.73,
               "Productos": [
                 {
                   "Id": 4074,
                   "Nombre": "Salmón ahumado",
-                  "Total": 3.59,
+                  "Total": 7.73,
                   "Tickets": [
                     {
                       "Id": 37382,
                       "Fecha": "2026-11-21T19:33:00",
                       "Descripcion": "SALMÓN AHUMADO",
                       "Importe": 3.59
+                    },
+                    {
+                      "Id": 40196,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "SALMÓN AHUMADO",
+                      "Importe": 4.14
                     }
                   ]
                 }
@@ -25402,7 +25710,7 @@
               "Id": 4039,
               "Nombre": "Salsas/Condimentos",
               "Orden": 4039,
-              "Total": 2.09,
+              "Total": 3.09,
               "Productos": [
                 {
                   "Id": 5100,
@@ -25414,6 +25722,19 @@
                       "Fecha": "2026-11-21T14:12:03",
                       "Descripcion": "CANELA MOLIDA AU",
                       "Importe": 2.09
+                    }
+                  ]
+                },
+                {
+                  "Id": 9150,
+                  "Nombre": "Orégano",
+                  "Total": 1.00,
+                  "Tickets": [
+                    {
+                      "Id": 40213,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "ORÉGANO",
+                      "Importe": 1.00
                     }
                   ]
                 }
@@ -25467,18 +25788,18 @@
           "Id": 4,
           "Nombre": "Hogar y limpieza",
           "Orden": 20,
-          "Total": 60.44,
+          "Total": 65.44,
           "Tipos": [
             {
               "Id": 5,
               "Nombre": "Droguería hogar",
               "Orden": 70,
-              "Total": 37.59,
+              "Total": 42.59,
               "Productos": [
                 {
                   "Id": 6,
                   "Nombre": "Bolsa supermercado",
-                  "Total": 0.69,
+                  "Total": 1.44,
                   "Tickets": [
                     {
                       "Id": 37329,
@@ -25509,19 +25830,55 @@
                       "Fecha": "2026-11-23T19:26:00",
                       "Descripcion": "BOLSA GADIS 48X60",
                       "Importe": 0.15
+                    },
+                    {
+                      "Id": 40172,
+                      "Fecha": "2026-11-24T19:56:00",
+                      "Descripcion": "BOLSA PLASTICO",
+                      "Importe": 0.15
+                    },
+                    {
+                      "Id": 40186,
+                      "Fecha": "2026-11-26T20:14:00",
+                      "Descripcion": "BOLSA GADIS 48X60",
+                      "Importe": 0.15
+                    },
+                    {
+                      "Id": 40182,
+                      "Fecha": "2026-11-27T20:17:00",
+                      "Descripcion": "BOLSA GADIS 48X60",
+                      "Importe": 0.15
+                    },
+                    {
+                      "Id": 40203,
+                      "Fecha": "2026-11-28T18:52:00",
+                      "Descripcion": "BOLSA PLASTICO",
+                      "Importe": 0.15
+                    },
+                    {
+                      "Id": 40206,
+                      "Fecha": "2026-11-28T20:25:00",
+                      "Descripcion": "BOLSA PLASTICO",
+                      "Importe": 0.15
                     }
                   ]
                 },
                 {
                   "Id": 22,
                   "Nombre": "Detergente lavadora",
-                  "Total": 12.32,
+                  "Total": 16.57,
                   "Tickets": [
                     {
                       "Id": 37351,
                       "Fecha": "2026-11-21T14:12:03",
                       "Descripcion": "DETERGENTE SKIP",
                       "Importe": 12.32
+                    },
+                    {
+                      "Id": 40166,
+                      "Fecha": "2026-11-25T20:23:00",
+                      "Descripcion": "Detergente Norit prendas bebé 1125 ml",
+                      "Importe": 4.25
                     }
                   ]
                 },
@@ -25646,13 +26003,13 @@
           "Id": 5,
           "Nombre": "Mascotas",
           "Orden": 50,
-          "Total": 36.69,
+          "Total": 37.89,
           "Tipos": [
             {
               "Id": 18,
               "Nombre": "Mascota",
               "Orden": 18,
-              "Total": 36.69,
+              "Total": 37.89,
               "Productos": [
                 {
                   "Id": 5108,
@@ -25716,6 +26073,19 @@
                       "Importe": 14.44
                     }
                   ]
+                },
+                {
+                  "Id": 31,
+                  "Nombre": "Juguete perro",
+                  "Total": 1.20,
+                  "Tickets": [
+                    {
+                      "Id": 40217,
+                      "Fecha": "2026-11-29T13:30:00",
+                      "Descripcion": "Barra de pan",
+                      "Importe": 1.20
+                    }
+                  ]
                 }
               ]
             }
@@ -25725,14 +26095,33 @@
           "Id": 6,
           "Nombre": "Ocio y cultura",
           "Orden": 60,
-          "Total": 3.95,
+          "Total": 6.95,
           "Tipos": [
             {
               "Id": 37,
               "Nombre": "Cafetería",
               "Orden": 37,
-              "Total": 3.95,
+              "Total": 6.95,
               "Productos": [
+                {
+                  "Id": 70,
+                  "Nombre": "Café con l. vegetal",
+                  "Total": 3.00,
+                  "Tickets": [
+                    {
+                      "Id": 40192,
+                      "Fecha": "2026-11-28T18:24:00",
+                      "Descripcion": "Café soja mediano",
+                      "Importe": 1.50
+                    },
+                    {
+                      "Id": 40193,
+                      "Fecha": "2026-11-28T18:24:00",
+                      "Descripcion": "Café soja mediano",
+                      "Importe": 1.50
+                    }
+                  ]
+                },
                 {
                   "Id": 25159,
                   "Nombre": "Chocolate a la taza",
@@ -25743,6 +26132,35 @@
                       "Fecha": "2026-11-21T20:26:00",
                       "Descripcion": "Chololate Valor a la taza brik",
                       "Importe": 3.95
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Nombre": "Bricolaje / Ferretería",
+          "Orden": 70,
+          "Total": 1.89,
+          "Tipos": [
+            {
+              "Id": 33,
+              "Nombre": "Ferretería",
+              "Orden": 33,
+              "Total": 1.89,
+              "Productos": [
+                {
+                  "Id": 62,
+                  "Nombre": "Tornillería",
+                  "Total": 1.89,
+                  "Tickets": [
+                    {
+                      "Id": 40181,
+                      "Fecha": "2026-11-28T20:51:00",
+                      "Descripcion": "Tornillos 3 x 20",
+                      "Importe": 1.89
                     }
                   ]
                 }
@@ -26015,24 +26433,30 @@
           "Id": 9,
           "Nombre": "Automoción",
           "Orden": 110,
-          "Total": 245.95,
+          "Total": 276.44,
           "Tipos": [
             {
               "Id": 4046,
               "Nombre": "Gasoil",
               "Orden": 4046,
-              "Total": 245.95,
+              "Total": 276.44,
               "Productos": [
                 {
                   "Id": 5127,
                   "Nombre": "Gasoil",
-                  "Total": 245.95,
+                  "Total": 276.44,
                   "Tickets": [
                     {
                       "Id": 37325,
                       "Fecha": "2026-11-21T14:20:00",
                       "Descripcion": "Gasoil",
                       "Importe": 34.95
+                    },
+                    {
+                      "Id": 40167,
+                      "Fecha": "2026-11-25T21:00:00",
+                      "Descripcion": "Gasoil",
+                      "Importe": 30.49
                     },
                     {
                       "Id": 37311,
@@ -26050,30 +26474,24 @@
           "Id": 8,
           "Nombre": "Servicios",
           "Orden": 111,
-          "Total": 201.32,
+          "Total": 157.06,
           "Tipos": [
             {
               "Id": 1039,
               "Nombre": "Butano",
               "Orden": 1039,
-              "Total": 83.36,
+              "Total": 39.10,
               "Productos": [
                 {
                   "Id": 2074,
                   "Nombre": "Butano",
-                  "Total": 83.36,
+                  "Total": 39.10,
                   "Tickets": [
                     {
                       "Id": 37312,
                       "Fecha": "2027-01-01T00:00:00",
                       "Descripcion": "Butano presupuestado",
-                      "Importe": 35.90
-                    },
-                    {
-                      "Id": 37322,
-                      "Fecha": "2027-01-01T00:00:00",
-                      "Descripcion": "Butano",
-                      "Importe": 47.46
+                      "Importe": 39.10
                     }
                   ]
                 }
@@ -26217,6 +26635,41 @@
                       "Fecha": "2027-01-01T00:00:00",
                       "Descripcion": "Peluquería presupuestado",
                       "Importe": 55.00
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Nombre": "Nancyprimor",
+          "Orden": 120,
+          "Total": 1.55,
+          "Tipos": [
+            {
+              "Id": 4044,
+              "Nombre": "Mercería",
+              "Orden": 4044,
+              "Total": 1.55,
+              "Productos": [
+                {
+                  "Id": 5124,
+                  "Nombre": "Adornos",
+                  "Total": 1.55,
+                  "Tickets": [
+                    {
+                      "Id": 40178,
+                      "Fecha": "2026-11-25T20:18:00",
+                      "Descripcion": "Cajita de metal",
+                      "Importe": 0.55
+                    },
+                    {
+                      "Id": 40179,
+                      "Fecha": "2026-11-25T20:18:00",
+                      "Descripcion": "Cajita de metal",
+                      "Importe": 1.00
                     }
                   ]
                 }
