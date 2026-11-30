@@ -23236,13 +23236,13 @@
           "Id": 4,
           "Nombre": "Hogar y limpieza",
           "Orden": 20,
-          "Total": 47.69,
+          "Total": 47.87,
           "Tipos": [
             {
               "Id": 5,
               "Nombre": "Droguería hogar",
               "Orden": 70,
-              "Total": 47.69,
+              "Total": 47.87,
               "Productos": [
                 {
                   "Id": 25169,
@@ -23260,7 +23260,7 @@
                 {
                   "Id": 6,
                   "Nombre": "Bolsa supermercado",
-                  "Total": 5.81,
+                  "Total": 5.99,
                   "Tickets": [
                     {
                       "Id": 36207,
@@ -23459,6 +23459,12 @@
                       "Fecha": "2026-11-18T20:51:00",
                       "Descripcion": "BOLSA PLASTICO",
                       "Importe": 0.15
+                    },
+                    {
+                      "Id": 40225,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Bolsa papel",
+                      "Importe": 0.18
                     },
                     {
                       "Id": 37232,
@@ -23959,13 +23965,13 @@
           "Id": 2,
           "Nombre": "Bricolaje / Ferretería",
           "Orden": 70,
-          "Total": 18.13,
+          "Total": 66.85,
           "Tipos": [
             {
               "Id": 33,
               "Nombre": "Ferretería",
               "Orden": 33,
-              "Total": 18.13,
+              "Total": 66.85,
               "Productos": [
                 {
                   "Id": 1074,
@@ -23993,15 +23999,83 @@
                   ]
                 },
                 {
+                  "Id": 11157,
+                  "Nombre": "Accesorios Electricidad/Electrónica",
+                  "Total": 22.23,
+                  "Tickets": [
+                    {
+                      "Id": 40219,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Prolongador blanco 5m",
+                      "Importe": 9.96
+                    },
+                    {
+                      "Id": 40222,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Ladrón 5 tomas 1m",
+                      "Importe": 4.89
+                    },
+                    {
+                      "Id": 40223,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Ladrón 5 tomas 1m",
+                      "Importe": 4.89
+                    },
+                    {
+                      "Id": 40224,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Ladrón 3 tomas 1m",
+                      "Importe": 2.49
+                    }
+                  ]
+                },
+                {
+                  "Id": 28163,
+                  "Nombre": "Bombilla",
+                  "Total": 15.73,
+                  "Tickets": [
+                    {
+                      "Id": 40226,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "3 Lamparas E27 pequeña 4000K",
+                      "Importe": 12.99
+                    },
+                    {
+                      "Id": 40227,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Lampara E27 pequeña 2700K",
+                      "Importe": 0.75
+                    },
+                    {
+                      "Id": 40228,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "Lampara E27 pequeña 2700K",
+                      "Importe": 1.99
+                    }
+                  ]
+                },
+                {
                   "Id": 26165,
                   "Nombre": "Pilas",
-                  "Total": 1.70,
+                  "Total": 12.46,
                   "Tickets": [
                     {
                       "Id": 37215,
                       "Fecha": "2026-11-14T20:14:45",
                       "Descripcion": "Pila Froiz Alkalina AA LR6 8 u",
                       "Importe": 1.70
+                    },
+                    {
+                      "Id": 40220,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "3 Pilas alcalinas  LR44",
+                      "Importe": 5.97
+                    },
+                    {
+                      "Id": 40221,
+                      "Fecha": "2026-11-19T20:07:00",
+                      "Descripcion": "6 Pilas litio CR2032",
+                      "Importe": 4.79
                     }
                   ]
                 }
